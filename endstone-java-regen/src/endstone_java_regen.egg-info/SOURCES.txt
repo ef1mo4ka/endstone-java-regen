@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+src/endstone_java_regen/__init__.py
+src/endstone_java_regen/config_manager.py
+src/endstone_java_regen/main.py
+src/endstone_java_regen/regen_loop.py
+src/endstone_java_regen/utils.py
+src/endstone_java_regen.egg-info/PKG-INFO
+src/endstone_java_regen.egg-info/SOURCES.txt
+src/endstone_java_regen.egg-info/dependency_links.txt
+src/endstone_java_regen.egg-info/entry_points.txt
+src/endstone_java_regen.egg-info/requires.txt
+src/endstone_java_regen.egg-info/top_level.txt

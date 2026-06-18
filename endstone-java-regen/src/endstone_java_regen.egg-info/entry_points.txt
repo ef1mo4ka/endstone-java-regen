@@ -1,0 +1,2 @@
+[endstone]
+java_regen = endstone_java_regen.main:JavaRegen
